@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\imgui">
+      <UniqueIdentifier>{d8828dcd-82fa-4e76-843f-4bfb8111aa67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Dengine">
+      <UniqueIdentifier>{0a9fef98-383c-4263-8c77-a3c75a17761c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\shaders">
+      <UniqueIdentifier>{a7503388-4318-4439-a99a-89135bb69692}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Dengine\Logger">
+      <UniqueIdentifier>{9d476b51-6749-433a-be0f-74d317458f24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Dengine\Objects">
+      <UniqueIdentifier>{cd228cb2-d202-4ef2-912c-020429b3736f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Dengine\Objects\Primitives">
+      <UniqueIdentifier>{8779bb02-529c-4b53-aff2-b0b1347da284}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Dengine\Rendering">
+      <UniqueIdentifier>{1a7029b5-128b-4d22-b3c0-12981050d037}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Dengine\Rendering\shaders">
+      <UniqueIdentifier>{f7fd1bef-27ee-401f-9ce2-d5bda3022b96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Dengine\Rendering\meshes">
+      <UniqueIdentifier>{a72a8ab9-e5c1-41f1-a660-bafe7f44b99a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Dengine\Rendering\MeshHandeler">
+      <UniqueIdentifier>{7c4902dd-59c6-435c-ab6b-36952ee488be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Dengine\Rendering\meshes\MeshData">
+      <UniqueIdentifier>{eeceef6d-7e50-4fd7-8e0e-5871dc318e9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Dengine\Rendering\meshes\MeshRenderer">
+      <UniqueIdentifier>{a054057a-6616-407f-acce-ffd150a636ae}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="dependencies\ImGUIOPNGL\imgui_widgets.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="dependencies\ImGUIOPNGL\imgui.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="dependencies\ImGUIOPNGL\imgui_demo.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="dependencies\ImGUIOPNGL\imgui_draw.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="dependencies\ImGUIOPNGL\imgui_impl_opengl3.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="dependencies\ImGUIOPNGL\imgui_impl_sdl3.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="dependencies\ImGUIOPNGL\imgui_tables.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="dependencies\GLAD\src\glad.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Dengine.cpp">
+      <Filter>Header Files\Dengine</Filter>
+    </ClCompile>
+    <ClCompile Include="Logger.cpp">
+      <Filter>Header Files\Dengine\Logger</Filter>
+    </ClCompile>
+    <ClCompile Include="shader.cpp">
+      <Filter>Header Files\Dengine\Rendering\shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="MeshDataHandeler.cpp">
+      <Filter>Header Files\Dengine\Rendering\MeshHandeler</Filter>
+    </ClCompile>
+    <ClCompile Include="Mesh.cpp">
+      <Filter>Header Files\Dengine\Rendering\meshes\MeshRenderer</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Dengine.h">
+      <Filter>Header Files\Dengine</Filter>
+    </ClInclude>
+    <ClInclude Include="Logger.h">
+      <Filter>Header Files\Dengine\Logger</Filter>
+    </ClInclude>
+    <ClInclude Include="shader.h">
+      <Filter>Header Files\Dengine\Rendering\shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshData.h">
+      <Filter>Header Files\Dengine\Rendering\meshes\MeshData</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshDataHandeler.h">
+      <Filter>Header Files\Dengine\Rendering\MeshHandeler</Filter>
+    </ClInclude>
+    <ClInclude Include="Mesh.h">
+      <Filter>Header Files\Dengine\Rendering\meshes\MeshRenderer</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="default.vert">
+      <Filter>Resource Files\shaders</Filter>
+    </None>
+    <None Include="default.frag">
+      <Filter>Resource Files\shaders</Filter>
+    </None>
+  </ItemGroup>
+</Project>
